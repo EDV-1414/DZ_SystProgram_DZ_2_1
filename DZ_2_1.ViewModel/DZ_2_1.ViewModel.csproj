@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Syncfusion.Presentation.Net.Core" Version="33.2.6" />
+	  <Reference Include="PresentationCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DZ_2_1.Model\DZ_2_1.Model.csproj" />
+  </ItemGroup>
+
+</Project>
